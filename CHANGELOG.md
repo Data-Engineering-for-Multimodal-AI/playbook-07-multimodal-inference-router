@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+### Added
+- `inference_client.py --queue vision-only` sends the vision-only frames to the mock client and
+  writes `output/inference_results_vision_only.jsonl`. The default run is unchanged (#11, @yushuosun).
+
 ## v1.1.0 (2026-11-26)
 
 Nothing the book shows has changed.
